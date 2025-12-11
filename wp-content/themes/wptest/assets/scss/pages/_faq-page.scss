@@ -1,0 +1,60 @@
+//
+// Faq pages
+// _______________
+
+.faq-page {
+    padding-block: 60px 120px;
+
+    h1 {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    button {
+        margin-inline: auto;
+    }
+
+    .faq-item {
+        padding: 24px 0;
+
+        &:not(:last-child) {
+            border-bottom: 1px solid #ddd;
+        }
+
+        &-header {
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        &-index {
+            font-size: 24px;
+            font-weight: 700;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        &-title {
+            font-size: 24px;
+        }
+
+        &-content {
+            display: none;
+            margin-top: 8px;
+        }
+    }
+
+
+    &.is-open {
+        .faq-item-title {
+            color: #0c4ab5;
+        }
+    }
+}

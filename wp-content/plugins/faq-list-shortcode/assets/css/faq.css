@@ -1,0 +1,32 @@
+.faq-item:not(:last-child)  {
+    padding: 16px 0;
+}
+
+.faq-item:not(:last-child) {
+    border-bottom: 1px solid #ddd;
+}
+
+.faq-item-header {
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.faq-item-index {
+    font-weight: 700;
+}
+
+.faq-item-title {
+    font-size: 24px;
+}
+
+.faq-item-content {
+    display: none;
+    margin-top: 8px;
+}
+
+.faq-item.is-open  .faq-item-title{
+    color: #0c4ab5;   
+}

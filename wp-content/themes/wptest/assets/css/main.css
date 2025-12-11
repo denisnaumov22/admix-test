@@ -1,0 +1,44 @@
+.faq-page {
+  padding-block: 60px 120px;
+}
+.faq-page h1 {
+  text-align: center;
+  margin-bottom: 48px;
+}
+.faq-page button {
+  margin-inline: auto;
+}
+.faq-page .faq-item {
+  padding: 24px 0;
+}
+.faq-page .faq-item:not(:last-child) {
+  border-bottom: 1px solid #ddd;
+}
+.faq-page .faq-item-header {
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.faq-page .faq-item-index {
+  font-size: 24px;
+  font-weight: 700;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.faq-page .faq-item-title {
+  font-size: 24px;
+}
+.faq-page .faq-item-content {
+  display: none;
+  margin-top: 8px;
+}
+.faq-page.is-open .faq-item-title {
+  color: #0c4ab5;
+}

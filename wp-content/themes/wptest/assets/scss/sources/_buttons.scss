@@ -1,0 +1,30 @@
+//
+// Buttons
+// _______________
+
+@use 'helpers/variables' as *;
+
+
+button {
+    display: block;
+    width: fit-content;
+    height: auto;
+    padding: 10px 14px;
+    border-radius: 16px;
+
+    &.btn {
+        transition: color 0.3s ease-in-out, background-color 0.3s ease-in-out;
+
+        &-outlined {
+            background-color: transparent;
+            color: black;
+            border: 2px solid black;
+
+            &:hover {
+                background-color: black;
+                color: white;
+            }
+        }
+    }
+}
+

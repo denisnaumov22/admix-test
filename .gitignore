@@ -1,0 +1,14 @@
+# Ignore everything by default
+*
+wp-content/themes/wptest/assets/node_modules/
+
+# Keep gitignore itself
+!.gitignore
+
+# Allow wp-content and its contents
+!wp-content/
+!wp-content/**
+!wp-content/index.php
+
+# Ignore node_modules inside wp-content
+wp-content/**/node_modules/
